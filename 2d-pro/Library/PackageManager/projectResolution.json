@@ -9,13 +9,13 @@
     "C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.83f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\BuiltInPackagesCombined.sha1"
   ],
   "outputs": {
-    "com.unity.ai.navigation@2.0.14": {
+    "com.unity.ai.navigation@2.0.17": {
       "name": "com.unity.ai.navigation",
       "displayName": "AI Navigation",
-      "resolvedPath": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Library\\PackageCache\\com.unity.ai.navigation@134dd6a3b97b",
-      "fingerprint": "134dd6a3b97bb75be809e267fbcd9c5071579dd2",
+      "resolvedPath": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Library\\PackageCache\\com.unity.ai.navigation@bb03111bde40",
+      "fingerprint": "bb03111bde40f24425d54baf2ddbbd9f0e732d83",
       "editorCompatibility": "6000.0.0a1",
-      "version": "2.0.14",
+      "version": "2.0.17",
       "source": "registry",
       "testable": false
     },
@@ -38,23 +38,13 @@
       "source": "builtin",
       "testable": false
     },
-    "com.unity.ide.rider@3.0.39": {
-      "name": "com.unity.ide.rider",
-      "displayName": "JetBrains Rider Editor",
-      "resolvedPath": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Library\\PackageCache\\com.unity.ide.rider@4504839d03f7",
-      "fingerprint": "4504839d03f7a5a4495357084a0ffd6e439892cf",
-      "editorCompatibility": "2021.3.0a1",
-      "version": "3.0.39",
-      "source": "registry",
-      "testable": false
-    },
-    "com.unity.ide.visualstudio@2.0.27": {
+    "com.unity.ide.visualstudio@2.0.29": {
       "name": "com.unity.ide.visualstudio",
       "displayName": "Visual Studio Editor",
-      "resolvedPath": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Library\\PackageCache\\com.unity.ide.visualstudio@dc1ddd4f09b6",
-      "fingerprint": "dc1ddd4f09b68a99b5dc00185f3b7551294e28a7",
+      "resolvedPath": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Library\\PackageCache\\com.unity.ide.visualstudio@42af3a235209",
+      "fingerprint": "42af3a235209974579e5d38b6839611458b5a0dd",
       "editorCompatibility": "2021.3.0a1",
-      "version": "2.0.27",
+      "version": "2.0.29",
       "source": "registry",
       "testable": false
     },
@@ -66,16 +56,6 @@
       "editorCompatibility": "2022.3.0a1",
       "version": "1.19.0",
       "source": "registry",
-      "testable": false
-    },
-    "com.unity.multiplayer.center@1.0.0": {
-      "name": "com.unity.multiplayer.center",
-      "displayName": "Multiplayer Center",
-      "resolvedPath": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Library\\PackageCache\\com.unity.multiplayer.center@f3fb577b3546",
-      "fingerprint": "f3fb577b3546594b97b8cc34307cd621f60f1c73",
-      "editorCompatibility": "6000.0.0a1",
-      "version": "1.0.0",
-      "source": "builtin",
       "testable": false
     },
     "com.unity.render-pipelines.universal@17.0.4": {
@@ -118,13 +98,13 @@
       "source": "builtin",
       "testable": false
     },
-    "com.unity.visualscripting@1.9.12": {
+    "com.unity.visualscripting@1.9.13": {
       "name": "com.unity.visualscripting",
       "displayName": "Visual Scripting",
-      "resolvedPath": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Library\\PackageCache\\com.unity.visualscripting@4edfcc09512f",
-      "fingerprint": "4edfcc09512f786fe1a7f50476d320b36dab9676",
+      "resolvedPath": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Library\\PackageCache\\com.unity.visualscripting@f7fc8a0b602c",
+      "fingerprint": "f7fc8a0b602c998ea6404d87f349b57562b248a2",
       "editorCompatibility": "6000.0.0a1",
-      "version": "1.9.12",
+      "version": "1.9.13",
       "source": "registry",
       "testable": false
     },
