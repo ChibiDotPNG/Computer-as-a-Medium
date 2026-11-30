@@ -5,16 +5,16 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639294227750235837
-    m_Hash: 3405274772
+      ticks: 639316503408290531
+    m_Hash: 3429046850
   m_LockFileStatus:
     m_FilePath: C:/Users/brean/Downloads/Documents/GitHub/Computer as a Medium/2d-pro/Packages/packages-lock.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639294227750282980
-    m_Hash: 3020992290
+      ticks: 639316503408347981
+    m_Hash: 869115012
 m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
 m_LocalPackages:
@@ -22,12 +22,12 @@ m_LocalPackages:
 m_ProjectPath: C:/Users/brean/Downloads/Documents/GitHub/Computer as a Medium/2d-pro/Packages
 m_EditorVersion: 6000.0.83f1 (dacc44548933)
 m_ResolvedPackages:
-- packageId: com.unity.ai.navigation@2.0.14
+- packageId: com.unity.ai.navigation@2.0.17
   testable: 0
   isDirectDependency: 1
-  version: 2.0.14
+  version: 2.0.17
   source: 1
-  resolvedPath: C:\Users\brean\Downloads\Documents\GitHub\Computer as a Medium\2d-pro\Library\PackageCache\com.unity.ai.navigation@134dd6a3b97b
+  resolvedPath: C:\Users\brean\Downloads\Documents\GitHub\Computer as a Medium\2d-pro\Library\PackageCache\com.unity.ai.navigation@bb03111bde40
   assetPath: Packages/com.unity.ai.navigation
   name: com.unity.ai.navigation
   displayName: AI Navigation
@@ -73,11 +73,13 @@ m_ResolvedPackages:
     - 2.0.14
     - 2.0.15
     - 2.0.16
+    - 2.0.17
     compatible:
     - 2.0.14
     - 2.0.15
     - 2.0.16
-    recommended: 2.0.16
+    - 2.0.17
+    recommended: 2.0.17
     deprecated: []
   dependencies:
   - name: com.unity.modules.ai
@@ -119,13 +121,13 @@ m_ResolvedPackages:
   entitlements:
     licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 639196286252750000
+  datePublishedTicks: 639310453194450000
   documentationUrl: https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/index.html
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/com.unity.ai.navigation.git
-    revision: 4ee1d652d94787ec330eb1706d9f63e885c9427f
+    revision: 68cb884407630f34ca6d85f0d685cae42ee67dd8
     path: 
   unityLifecycle:
     version: 2.0.14
@@ -138,17 +140,14 @@ m_ResolvedPackages:
   git:
     hash: 
     revision: 
-  upmReserved: '{"changelog":"### Changed\n* The samples now use the Input System
-    package (`com.unity.inputsystem`) for player input instead of the legacy Input
-    Manager.\n\n### Fixed\n* The **AI Navigation** preferences were not searchable
-    from the Preferences window search field.\n* Errors from NavigationOverlay logged
-    to the console when the NavMeshAgent was selected at the start of playmode.\n*
-    Fixed the options in the **AI Navigation** overlay overlapping each other when
-    the overlay was squished. The options panel is now wrapped in a scroll view.
-    ([UUM-133539](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-133539))"}'
+  upmReserved: '{"changelog":"### Fixed\n* Fixed NavMesh Surface so that it no longer
+    logs the Console warning that `Camera.onPreCull` is obsolete in Unity 7000.0
+    and newer. (UUM-160410)\n* Fixed a disabled `NavMeshLink` being tracked for position
+    updates as soon as its `autoUpdate` property was set to `true` from a script.
+    ([UUM-161203](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-161203))"}'
   assetStore:
     productId: 
-  fingerprint: 134dd6a3b97bb75be809e267fbcd9c5071579dd2
+  fingerprint: bb03111bde40f24425d54baf2ddbbd9f0e732d83
   editorCompatibility:
     compatibilityLevel: 0
     minimumPackageVersion: 2.0.14
@@ -521,147 +520,12 @@ m_ResolvedPackages:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.ide.rider@3.0.39
+- packageId: com.unity.ide.visualstudio@2.0.29
   testable: 0
   isDirectDependency: 1
-  version: 3.0.39
+  version: 2.0.29
   source: 1
-  resolvedPath: C:\Users\brean\Downloads\Documents\GitHub\Computer as a Medium\2d-pro\Library\PackageCache\com.unity.ide.rider@4504839d03f7
-  assetPath: Packages/com.unity.ide.rider
-  name: com.unity.ide.rider
-  displayName: JetBrains Rider Editor
-  author:
-    name: 
-    email: 
-    url: 
-  category: 
-  type: 
-  description: The JetBrains Rider Editor package provides an integration for using
-    the JetBrains Rider IDE as a code editor for Unity. It adds support for generating
-    .csproj files for code completion and auto-discovery of installations.
-  errors: []
-  versions:
-    all:
-    - 1.0.2
-    - 1.0.6
-    - 1.0.8
-    - 1.1.0
-    - 1.1.1
-    - 1.1.2-preview
-    - 1.1.2-preview.2
-    - 1.1.3-preview.1
-    - 1.1.4-preview
-    - 1.1.4
-    - 1.2.0-preview
-    - 1.2.1
-    - 2.0.0-preview
-    - 2.0.1
-    - 2.0.2
-    - 2.0.3
-    - 2.0.5
-    - 2.0.7
-    - 3.0.1
-    - 3.0.2
-    - 3.0.3
-    - 3.0.4
-    - 3.0.5
-    - 3.0.6
-    - 3.0.7
-    - 3.0.9
-    - 3.0.10
-    - 3.0.12
-    - 3.0.13
-    - 3.0.14
-    - 3.0.15
-    - 3.0.16
-    - 3.0.17
-    - 3.0.18
-    - 3.0.20
-    - 3.0.21
-    - 3.0.22
-    - 3.0.24
-    - 3.0.25
-    - 3.0.26
-    - 3.0.27
-    - 3.0.28
-    - 3.0.31
-    - 3.0.34
-    - 3.0.35
-    - 3.0.36
-    - 3.0.37
-    - 3.0.38
-    - 3.0.39
-    - 3.0.40
-    - 3.1.0
-    compatible:
-    - 3.0.39
-    - 3.0.40
-    - 3.1.0
-    recommended: 3.0.40
-    deprecated:
-    - 3.0.37
-  dependencies:
-  - name: com.unity.ext.nunit
-    version: 1.0.6
-  resolvedDependencies:
-  - name: com.unity.ext.nunit
-    version: 2.0.5
-  keywords: []
-  registry:
-    id: main
-    name: 
-    url: https://packages.unity.com
-    scopes: []
-    isDefault: 1
-    capabilities: 7
-    configSource: 0
-    compliance:
-      status: 0
-      violations: []
-  hideInEditor: 1
-  entitlements:
-    licensingModel: 1
-  isAssetStorePackage: 0
-  datePublishedTicks: 639045875071620000
-  documentationUrl: https://docs.unity3d.com/Packages/com.unity.ide.rider@3.0/manual/index.html
-  hasRepository: 1
-  repository:
-    type: git
-    url: https://github.cds.internal.unity3d.com/unity/com.unity.ide.rider.git
-    revision: 4da98b83c4f1de974829959526a470c26a8fa9f4
-    path: 
-  unityLifecycle:
-    version: 3.0.39
-    nextVersion: 
-    recommendedVersion: 
-    isDeprecated: 0
-    deprecationMessage: 
-  isDeprecated: 0
-  deprecationMessage: 
-  git:
-    hash: 
-    revision: 
-  upmReserved: '{"changelog":"- fix the indent of the LinkButton\n- fix project generation
-    to avoid attempts to restore NuGet packages (with some of the MSBuild versions)"}'
-  assetStore:
-    productId: 
-  fingerprint: 4504839d03f7a5a4495357084a0ffd6e439892cf
-  editorCompatibility:
-    compatibilityLevel: 0
-    minimumPackageVersion: 3.0.39
-    minimumUnityVersion: 2021.3
-  compliance:
-    status: 0
-    violation:
-      scopePatternExpression: 
-      message: 
-      readMoreLink: 
-- packageId: com.unity.ide.visualstudio@2.0.27
-  testable: 0
-  isDirectDependency: 1
-  version: 2.0.27
-  source: 1
-  resolvedPath: C:\Users\brean\Downloads\Documents\GitHub\Computer as a Medium\2d-pro\Library\PackageCache\com.unity.ide.visualstudio@dc1ddd4f09b6
+  resolvedPath: C:\Users\brean\Downloads\Documents\GitHub\Computer as a Medium\2d-pro\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209
   assetPath: Packages/com.unity.ide.visualstudio
   name: com.unity.ide.visualstudio
   displayName: Visual Studio Editor
@@ -713,18 +577,8 @@ m_ResolvedPackages:
     - 2.0.29
     recommended: 2.0.29
     deprecated: []
-  dependencies:
-  - name: com.unity.test-framework
-    version: 1.1.33
-  resolvedDependencies:
-  - name: com.unity.test-framework
-    version: 1.6.0
-  - name: com.unity.ext.nunit
-    version: 2.0.5
-  - name: com.unity.modules.imgui
-    version: 1.0.0
-  - name: com.unity.modules.jsonserialize
-    version: 1.0.0
+  dependencies: []
+  resolvedDependencies: []
   keywords: []
   registry:
     id: main
@@ -741,13 +595,13 @@ m_ResolvedPackages:
   entitlements:
     licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 639057939089480000
+  datePublishedTicks: 639287738305050000
   documentationUrl: https://docs.unity3d.com/Packages/com.unity.ide.visualstudio@2.0/manual/index.html
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/com.unity.ide.visualstudio.git
-    revision: 4b2a3082a6e79faf658e8d766c820083b736eed6
+    revision: 2f1341d571a7fc8600c9aade07412391b749d562
     path: 
   unityLifecycle:
     version: 2.0.27
@@ -760,14 +614,15 @@ m_ResolvedPackages:
   git:
     hash: 
     revision: 
-  upmReserved: '{"changelog":"Integration:\n\n- Fix Visual Studio Integration to
-    properly wait for the solution to be opened.\n\nProject generation:\n\n- Disable
-    Workspace-based development feature in `settings.json`.\n- Ensure that we only
-    have one `sln` or `slnx` file at a time.\n- Properly handle filenames with special
-    characters in `link` tags."}'
+  upmReserved: '{"changelog":"Integration:\n\n- Delegate project generation to Unity''s
+    MSBuild pipeline when `UNITY_MSBUILD_ENABLED` is set, retaining design-time IDE
+    analyzers, user-project capabilities, and editor configuration.\n- Remove stale
+    generated MSBuild integration metadata when returning to regular compilation.\n-
+    Remove the `com.unity.test-framework` dependency. The Test Explorer integration
+    is now compiled only when the Test Framework package is present in the project."}'
   assetStore:
     productId: 
-  fingerprint: dc1ddd4f09b68a99b5dc00185f3b7551294e28a7
+  fingerprint: 42af3a235209974579e5d38b6839611458b5a0dd
   editorCompatibility:
     compatibilityLevel: 0
     minimumPackageVersion: 2.0.27
@@ -946,99 +801,6 @@ m_ResolvedPackages:
     compatibilityLevel: 0
     minimumPackageVersion: 1.19.0
     minimumUnityVersion: 2022.3
-  compliance:
-    status: 0
-    violation:
-      scopePatternExpression: 
-      message: 
-      readMoreLink: 
-- packageId: com.unity.multiplayer.center@1.0.0
-  testable: 0
-  isDirectDependency: 1
-  version: 1.0.0
-  source: 2
-  resolvedPath: C:\Users\brean\Downloads\Documents\GitHub\Computer as a Medium\2d-pro\Library\PackageCache\com.unity.multiplayer.center@f3fb577b3546
-  assetPath: Packages/com.unity.multiplayer.center
-  name: com.unity.multiplayer.center
-  displayName: Multiplayer Center
-  author:
-    name: 
-    email: 
-    url: 
-  category: 
-  type: 
-  description: The multiplayer center provides a starting point to create multiplayer
-    games. It will recommend specific packages and enable you to easily access integrations,
-    samples and documentation.
-  errors: []
-  versions:
-    all:
-    - 1.0.0
-    compatible:
-    - 1.0.0
-    recommended: 1.0.0
-    deprecated: []
-  dependencies:
-  - name: com.unity.modules.uielements
-    version: 1.0.0
-  resolvedDependencies:
-  - name: com.unity.modules.uielements
-    version: 1.0.0
-  - name: com.unity.modules.ui
-    version: 1.0.0
-  - name: com.unity.modules.imgui
-    version: 1.0.0
-  - name: com.unity.modules.jsonserialize
-    version: 1.0.0
-  - name: com.unity.modules.hierarchycore
-    version: 1.0.0
-  keywords:
-  - Multiplayer
-  - Netcode
-  - Services
-  - Tools
-  registry:
-    id: main
-    name: 
-    url: https://packages.unity.com
-    scopes: []
-    isDefault: 1
-    capabilities: 7
-    configSource: 0
-    compliance:
-      status: 0
-      violations: []
-  hideInEditor: 1
-  entitlements:
-    licensingModel: 0
-  isAssetStorePackage: 0
-  datePublishedTicks: 0
-  documentationUrl: 
-  hasRepository: 0
-  repository:
-    type: 
-    url: 
-    revision: 
-    path: 
-  unityLifecycle:
-    version: 1.0.0
-    nextVersion: 
-    recommendedVersion: 
-    isDeprecated: 0
-    deprecationMessage: 
-  isDeprecated: 0
-  deprecationMessage: 
-  git:
-    hash: 
-    revision: 
-  upmReserved: 
-  assetStore:
-    productId: 
-  fingerprint: f3fb577b3546594b97b8cc34307cd621f60f1c73
-  editorCompatibility:
-    compatibilityLevel: 0
-    minimumPackageVersion: 1.0.0
-    minimumUnityVersion: 6000.0
   compliance:
     status: 0
     violation:
@@ -1557,12 +1319,12 @@ m_ResolvedPackages:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.visualscripting@1.9.12
+- packageId: com.unity.visualscripting@1.9.13
   testable: 0
   isDirectDependency: 1
-  version: 1.9.12
+  version: 1.9.13
   source: 1
-  resolvedPath: C:\Users\brean\Downloads\Documents\GitHub\Computer as a Medium\2d-pro\Library\PackageCache\com.unity.visualscripting@4edfcc09512f
+  resolvedPath: C:\Users\brean\Downloads\Documents\GitHub\Computer as a Medium\2d-pro\Library\PackageCache\com.unity.visualscripting@f7fc8a0b602c
   assetPath: Packages/com.unity.visualscripting
   name: com.unity.visualscripting
   displayName: Visual Scripting
@@ -1653,13 +1415,13 @@ m_ResolvedPackages:
   entitlements:
     licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 639202441086160000
+  datePublishedTicks: 639288883125850000
   documentationUrl: https://docs.unity3d.com/Packages/com.unity.visualscripting@1.9/manual/index.html
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/com.unity.visualscripting.git
-    revision: c48fbffda45c8651be75bab8fb3e25a835e12ef2
+    revision: 49be2f95fb68fae3681a1c9eb0eee0a62d689a92
     path: 
   unityLifecycle:
     version: 1.9.12
@@ -1672,15 +1434,17 @@ m_ResolvedPackages:
   git:
     hash: 
     revision: 
-  upmReserved: '{"changelog":"### Changed\n- Added resets for static variables via
-    `[RuntimeInitializeOnLoadMethod]` to support Fast Enter Play Mode.\n### Fixed\n-
-    Fixed a bug where changes to graph connections in Play Mode were not being listened
-    to by the graph. [UUM-130106](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-130106)\n-
-    Fixed an OverflowException thrown when regenerating nodes for methods whose `ulong`
-    parameters have default values exceeding `Int64.MaxValue`. [UUM-130107](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-130107)"}'
+  upmReserved: '{"changelog":"### Fixed\n- Fixed `Singleton` throwing \"Trying to
+    destroy invalid instance\" when a stale instance is destroyed after entering
+    Play Mode with Fast Enter Play Mode (domain reload disabled).\n- Fixed a duplicate
+    `SceneManager.sceneUnloaded` handler being added on each Play Mode entry with
+    Fast Enter Play Mode (domain reload disabled).\n- Fixed the `CoroutineRunner`,
+    `GlobalMessageListener` and `VariablesSaver` singletons, and other runtime statics,
+    not being reset when entering Play Mode with Fast Enter Play Mode (domain reload
+    disabled)."}'
   assetStore:
     productId: 
-  fingerprint: 4edfcc09512f786fe1a7f50476d320b36dab9676
+  fingerprint: f7fc8a0b602c998ea6404d87f349b57562b248a2
   editorCompatibility:
     compatibilityLevel: 0
     minimumPackageVersion: 1.9.12
@@ -5032,6 +4796,7 @@ m_ResolvedPackages:
     - 17.0.2
     - 17.0.3
     - 18.0.0
+    - 18.0.1
     compatible:
     - 10.2.3
     - 10.2.4
@@ -5395,6 +5160,7 @@ m_ResolvedPackages:
     - 16.0.1
     - 16.0.2
     - 17.0.0
+    - 17.0.1
     compatible:
     - 9.1.2
     - 9.1.3
@@ -5691,6 +5457,7 @@ m_ResolvedPackages:
     - 17.0.1
     - 17.0.2
     - 18.0.0
+    - 18.0.1
     compatible:
     - 10.1.1
     recommended: 10.1.1
@@ -5976,6 +5743,7 @@ m_ResolvedPackages:
     - 10.0.0
     - 10.0.1
     - 10.0.2
+    - 11.0.0
     compatible:
     - 4.1.1
     - 4.1.2
@@ -6120,6 +5888,7 @@ m_ResolvedPackages:
     - 7.0.1
     - 7.0.2
     - 8.0.0
+    - 8.0.1
     compatible:
     - 1.1.11
     recommended: 1.1.11
@@ -7070,6 +6839,7 @@ m_ResolvedPackages:
     - 16.0.0
     - 16.0.1
     - 17.0.0
+    - 17.0.1
     compatible:
     - 9.1.2
     recommended: 9.1.2
