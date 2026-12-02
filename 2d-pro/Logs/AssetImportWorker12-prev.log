@@ -1,0 +1,724 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.0/staging' branch; Version is '6000.0.83f1 (dacc44548933) revision 14339140'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 32478 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-brean" at "2026-12-01T16:56:22.5627553Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-01T16:56:22Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.83f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker12
+-projectPath
+C:/Users/brean/Downloads/Documents/GitHub/Computer as a Medium/2d-pro
+-logFile
+Logs/AssetImportWorker12.log
+-srvPort
+54623
+-parentPid
+10096
+-analyticsCloudUserId
+2475863912063
+-analyticsCloudProjectId
+b44f98b2-7c35-4fc1-aa70-e9f15a2674b7
+-analyticsLocalProjectId
+8ac2ea9e65727f440a44a7453a4090f8
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+c3a97d7a8524e9d43f5000183a38ebfc64f09205
+-cbmMachineId
+3butRb8wNCZGF9hbadwbPmuSDMU=
+-licensingIpc
+LicenseClient-brean
+-job-worker-count
+13
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/brean/Downloads/Documents/GitHub/Computer as a Medium/2d-pro
+C:/Users/brean/Downloads/Documents/GitHub/Computer as a Medium/2d-pro
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [16420]  Target information:
+
+Player connection [16420]  * "[IP] 192.168.1.50 [Port] 0 [Flags] 2 [Guid] 1283618664 [EditorId] 1283618664 [Version] 1048832 [Id] WindowsEditor(7,PChibi) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16420] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16420] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 13
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 6892, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              bd2c96bedc274fe7a9045b88324c1683
+  Correlation Id:          3800195894c4ba4146a1c9ec7c60e597
+  External correlation Id: 6032896997939597094
+  Machine Id:              3butRb8wNCZGF9hbadwbPmuSDMU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-brean" (connect: 0.00s, validation: 0.00s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-brean-notifications" at "2026-12-01T16:56:22.6463048Z"
+[Licensing::Module] Licensing Background thread has ended after 0.08s
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 540.48 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.83f1 (dacc44548933)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/brean/Downloads/Documents/GitHub/Computer as a Medium/2d-pro/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4070 (ID=0x2786)
+    Vendor:   NVIDIA
+    VRAM:     12010 MB
+    Driver:   32.0.16.1088
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56164
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.449275 seconds.
+- Loaded All Assemblies, in  7.927 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.228 seconds
+Domain Reload Profiling: 8153ms
+	BeginReloadAssembly (6681ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (248ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (482ms)
+	LoadAllAssembliesAndSetupDomain (507ms)
+		LoadAssemblies (6682ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (500ms)
+			TypeCache.Refresh (499ms)
+				TypeCache.ScanAssembly (490ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (228ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (198ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (38ms)
+			ProcessInitializeOnLoadAttributes (99ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2475863912063-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  7.204 seconds
+Refreshing native plugins compatible for Editor in 1.42 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 1.43 ms, found 5 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.530 seconds
+Domain Reload Profiling: 7730ms
+	BeginReloadAssembly (126ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (26ms)
+	LoadAllAssembliesAndSetupDomain (7015ms)
+		LoadAssemblies (6730ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (358ms)
+			TypeCache.Refresh (288ms)
+				TypeCache.ScanAssembly (275ms)
+			BuildScriptInfoCaches (58ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (530ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (383ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (97ms)
+			ProcessInitializeOnLoadAttributes (237ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 1.98 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 7124 unused Assets / (3.8 MB). Loaded Objects now: 7844.
+Memory consumption went from 160.8 MB to 157.0 MB.
+Total: 7.141800 ms (FindLiveObjects: 1.480100 ms CreateObjectMapping: 0.502600 ms MarkObjects: 3.601600 ms  DeleteObjects: 1.556700 ms)
+
+Curl error 23: Failure writing output to destination, passed 293 returned 0
+========================================================================
+Received Import Request.
+  Time since last request: 259403.571749 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0075.png
+  artifactKey: Guid(0ed3c5003233dd9449381d51ce914dfa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0075.png using Guid(0ed3c5003233dd9449381d51ce914dfa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '47fc97087369ba2dceee671c0a525a39') in 0.0822672 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0107.png
+  artifactKey: Guid(d535ef6e19803fd498602237dc92afe6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0107.png using Guid(d535ef6e19803fd498602237dc92afe6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bc5868a0446bd6cf4b13ab3b726a3637') in 0.0084676 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0125.png
+  artifactKey: Guid(18eab317e9e95064cbcccbaeac8c138c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0125.png using Guid(18eab317e9e95064cbcccbaeac8c138c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cea7263727c4a7c5cb476d15e29b889b') in 0.0106752 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0130.png
+  artifactKey: Guid(01cd8405a1bdf3c4b93c1607b2a29fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0130.png using Guid(01cd8405a1bdf3c4b93c1607b2a29fb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '155a4228ac2b1602a284b866685e7ad7') in 0.0068105 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0122.png
+  artifactKey: Guid(87c246f567d7a0645a742a0ae172b447) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0122.png using Guid(87c246f567d7a0645a742a0ae172b447) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '40022365027ae97eba0f085a3b542e1e') in 0.0111821 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0116.png
+  artifactKey: Guid(3fde35cf8a7846c43b2abad31b9b394a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0116.png using Guid(3fde35cf8a7846c43b2abad31b9b394a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dd5f901f9526df407f81e7e143d24fc7') in 0.0125444 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0106.png
+  artifactKey: Guid(6649f06d74c2c2342915fd4acae54a47) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0106.png using Guid(6649f06d74c2c2342915fd4acae54a47) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '47ddf58fab74ee4687934cf29b72c98f') in 0.0091342 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0117.png
+  artifactKey: Guid(fe9c40105bbacf0478425ee91f072d5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0117.png using Guid(fe9c40105bbacf0478425ee91f072d5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '57a1b1021f38d6aac484e78043462390') in 0.0061351 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0102.png
+  artifactKey: Guid(0630cd26425a6fc4fabd3ea1e56ed280) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0102.png using Guid(0630cd26425a6fc4fabd3ea1e56ed280) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2a5c8d97a16495ef0201d0799d102b58') in 0.0061539 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0097.png
+  artifactKey: Guid(9fef3cb8c99c56843af61160b872677d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0097.png using Guid(9fef3cb8c99c56843af61160b872677d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b8d0b0ca02c994bfe0c0cbbc9d641b7b') in 0.0064906 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0103.png
+  artifactKey: Guid(1d12ef0908102194aa7449ec079941e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0103.png using Guid(1d12ef0908102194aa7449ec079941e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '070d8fb3e8aa0628d0f27437fbc4bdfe') in 0.0062006 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0120.png
+  artifactKey: Guid(28c82c54fb70a0e429cfa919ce9a847d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0120.png using Guid(28c82c54fb70a0e429cfa919ce9a847d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1bbd22c027f1929429f749da1681e3c5') in 0.0061735 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0080.png
+  artifactKey: Guid(c53091b7de2882a48a750bfc9b03ed89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0080.png using Guid(c53091b7de2882a48a750bfc9b03ed89) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '788fd0271fd93f6fc48aeaebd16206cf') in 0.0053896 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0119.png
+  artifactKey: Guid(231164341b35da04abf06405503810ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0119.png using Guid(231164341b35da04abf06405503810ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a315a2adee5c1846b9c607fb0ae033b3') in 0.0111203 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0114.png
+  artifactKey: Guid(47b2cedeff32c5a44980b95b85866677) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0114.png using Guid(47b2cedeff32c5a44980b95b85866677) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4e210eaf4b75965409e42686d73b337e') in 0.0048084 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0131.png
+  artifactKey: Guid(35b6e0b31af02ef46accd8420c1f8de5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0131.png using Guid(35b6e0b31af02ef46accd8420c1f8de5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '245090378a94796628b56538bdc4ac06') in 0.0059417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0084.png
+  artifactKey: Guid(d38dc53cdf52b3f4999f294f100969db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0084.png using Guid(d38dc53cdf52b3f4999f294f100969db) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4079111b0aae93bd1da4ed470ea7a87e') in 0.0052734 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0099.png
+  artifactKey: Guid(6c9e1521af27bd6429d4cd718dd15b0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0099.png using Guid(6c9e1521af27bd6429d4cd718dd15b0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1309f9d1219701092ced63c3dcf7ff21') in 0.0096529 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0077.png
+  artifactKey: Guid(97a42f999a400344b96232fd0f4ced6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0077.png using Guid(97a42f999a400344b96232fd0f4ced6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f3990fdf306c3698320d73e53b766e8') in 0.0058463 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0110.png
+  artifactKey: Guid(16ba7b5cee1ebf042a4913437447d549) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0110.png using Guid(16ba7b5cee1ebf042a4913437447d549) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '953b01a295e22ca62acb0d11b1c8b3ff') in 0.0120543 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0092.png
+  artifactKey: Guid(613afa7ad16efba4688df9dc94b6b77f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0092.png using Guid(613afa7ad16efba4688df9dc94b6b77f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '51e9bcc3b29d66ed0303a0854a7db383') in 0.0073525 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0113.png
+  artifactKey: Guid(255f4f96d550dec4681ce9b9fbed6d79) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0113.png using Guid(255f4f96d550dec4681ce9b9fbed6d79) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '63d0697dabffc48dd6805130a1092f68') in 0.0063846 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0086.png
+  artifactKey: Guid(343039dbd396da648ad5e6c8e8b7a41a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0086.png using Guid(343039dbd396da648ad5e6c8e8b7a41a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3e460b93ce0d5c22604962845ad74624') in 0.0063792 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0096.png
+  artifactKey: Guid(33349d61d77306b479c7674d18a94cd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0096.png using Guid(33349d61d77306b479c7674d18a94cd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c71a758e40ee5368d953616fdc365426') in 0.0052065 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0091.png
+  artifactKey: Guid(488f5b4c2abd0db4ca67b158ee06df9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0091.png using Guid(488f5b4c2abd0db4ca67b158ee06df9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5f8502015cdddef6351a2b72a9f66ab6') in 0.0060806 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0124.png
+  artifactKey: Guid(713b92146a4b208459658b1c0833c24f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0124.png using Guid(713b92146a4b208459658b1c0833c24f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '67efa942b26acefb43225d1b95ccc260') in 0.0062352 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0126.png
+  artifactKey: Guid(c17b5021e5bb71840af58c236f71b21d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0126.png using Guid(c17b5021e5bb71840af58c236f71b21d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6cbef727eb8b9fa763e6208eb099f849') in 0.0058519 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0123.png
+  artifactKey: Guid(9eb5cddc89a2c2f468f93d0c7f87750d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0123.png using Guid(9eb5cddc89a2c2f468f93d0c7f87750d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a958c928e23c3f937674c9aa5e60137f') in 0.0060285 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0098.png
+  artifactKey: Guid(3c3838d9a6c69b84299b28198b19a32e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0098.png using Guid(3c3838d9a6c69b84299b28198b19a32e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '00f507d432be461d27b74add4c11b966') in 0.0104092 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.585014 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0060.png
+  artifactKey: Guid(780c26fd37f005e458ad3558dc1d00e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0060.png using Guid(780c26fd37f005e458ad3558dc1d00e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '518280e924909c8bb901cc2ec083c43d') in 0.0093767 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0054.png
+  artifactKey: Guid(ee1ae693df0c4184dbf29c52fc161d05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0054.png using Guid(ee1ae693df0c4184dbf29c52fc161d05) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '365e0e5cb2546521f56f1c4e3b0b75a5') in 0.0069599 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0044.png
+  artifactKey: Guid(1f4018d1a4de12d42b71b56dbfe3445e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0044.png using Guid(1f4018d1a4de12d42b71b56dbfe3445e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7d964c94f2a6a501109b125b5e483b2d') in 0.0060804 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0072.png
+  artifactKey: Guid(c786d4fdc7be99e4dba984f748b69b69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0072.png using Guid(c786d4fdc7be99e4dba984f748b69b69) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '35ed5ca0cbe9422457a184d77d109189') in 0.0074503 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0070.png
+  artifactKey: Guid(098a7950618551b42b471d4f465c37fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0070.png using Guid(098a7950618551b42b471d4f465c37fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5c1ad74428d0d3dc46b955b76acaec97') in 0.0074986 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0068.png
+  artifactKey: Guid(81d90aa19eab83e4088d0823721edb44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0068.png using Guid(81d90aa19eab83e4088d0823721edb44) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '652478e2d5e5addbc7e6bb85953b4e63') in 0.0123396 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0038.png
+  artifactKey: Guid(302ac4146e5d33644a773992d9f303f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0038.png using Guid(302ac4146e5d33644a773992d9f303f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '99ef905c4f1c3013a54698d01284fb9e') in 0.0065307 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0040.png
+  artifactKey: Guid(222c6d9edb2cf4b42a56c251e5968850) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0040.png using Guid(222c6d9edb2cf4b42a56c251e5968850) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b1941c8a25b47a202381f84abba1bb31') in 0.006744 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.009876 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0015.png
+  artifactKey: Guid(d43feab855267a446a56694f97c0154a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0015.png using Guid(d43feab855267a446a56694f97c0154a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4b059ac33328c0ae557da0987f03db53') in 0.0072369 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0024.png
+  artifactKey: Guid(1fe155d1c1aae3044aaad4a2bdbb1368) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0024.png using Guid(1fe155d1c1aae3044aaad4a2bdbb1368) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '44928794913420c9ac6f99dbcffef5ab') in 0.0093623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0012.png
+  artifactKey: Guid(5dfc7d5c7a980e048ac68d8e783afe76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0012.png using Guid(5dfc7d5c7a980e048ac68d8e783afe76) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6508f88dbd6e41747baa39d17daa656a') in 0.007168 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0006.png
+  artifactKey: Guid(ebd7b3877ab9bff40bbfcdf1efae082e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0006.png using Guid(ebd7b3877ab9bff40bbfcdf1efae082e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a47f45a3e862f3cfd55cf5ad1aeb495c') in 0.0123083 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 14.069421 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0079.png
+  artifactKey: Guid(3662ddb175718d749b8de0e427c15e11) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0079.png using Guid(3662ddb175718d749b8de0e427c15e11) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7444699eac70a71af7cb52e95224dc89') in 0.0090244 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0075.png
+  artifactKey: Guid(0ed3c5003233dd9449381d51ce914dfa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0075.png using Guid(0ed3c5003233dd9449381d51ce914dfa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '66b62fc4c9676a38fe8c42438dda5d94') in 0.0126012 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0108.png
+  artifactKey: Guid(016d54b56a374ed4691dec0a24c3f9d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0108.png using Guid(016d54b56a374ed4691dec0a24c3f9d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e2e052783f0d9a9a0afeadba35c814a3') in 0.0145623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0117.png
+  artifactKey: Guid(fe9c40105bbacf0478425ee91f072d5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0117.png using Guid(fe9c40105bbacf0478425ee91f072d5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7fbe95593a6682c6ed2e31411aae0c6a') in 0.0120684 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0120.png
+  artifactKey: Guid(28c82c54fb70a0e429cfa919ce9a847d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0120.png using Guid(28c82c54fb70a0e429cfa919ce9a847d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e01ae1189d28bcd85336ff59d5911852') in 0.014695 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0083.png
+  artifactKey: Guid(3b9b9fee050367e4aa0a546349ddc263) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0083.png using Guid(3b9b9fee050367e4aa0a546349ddc263) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1edfb2530114e193a23e55ae2897abf3') in 0.0068838 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0092.png
+  artifactKey: Guid(613afa7ad16efba4688df9dc94b6b77f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0092.png using Guid(613afa7ad16efba4688df9dc94b6b77f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e6f44a378e6c31e12e10d2aabd8fc5be') in 0.0049845 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0091.png
+  artifactKey: Guid(488f5b4c2abd0db4ca67b158ee06df9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0091.png using Guid(488f5b4c2abd0db4ca67b158ee06df9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a1fb41cbd6a6175a429dd8bc5f5d0f2c') in 0.0046867 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.840028 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0060.png
+  artifactKey: Guid(780c26fd37f005e458ad3558dc1d00e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0060.png using Guid(780c26fd37f005e458ad3558dc1d00e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9b0a7ede4377b1a85cd8c60eccb84f42') in 0.0111044 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000009 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0069.png
+  artifactKey: Guid(3d8a46c345bf3d24d8a7ac65bfb3ab5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0069.png using Guid(3d8a46c345bf3d24d8a7ac65bfb3ab5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '376d570d6c6da92c4d9321daf0464cde') in 0.01707 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0050.png
+  artifactKey: Guid(de74e8355d7fc9f47a4b703c301f5ca4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0050.png using Guid(de74e8355d7fc9f47a4b703c301f5ca4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6e91230247cbaaa33060751397fcb5c5') in 0.0137998 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0045.png
+  artifactKey: Guid(90593dc314c3e4b42a350725877e79c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0045.png using Guid(90593dc314c3e4b42a350725877e79c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1bfe953e0b55847e2ec28c5cf866d4d9') in 0.0071355 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0049.png
+  artifactKey: Guid(7d5d0717d8cc46144b16239887313ec2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0049.png using Guid(7d5d0717d8cc46144b16239887313ec2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '49161b0245428f21f71ab1a69e7ea3a5') in 0.0083767 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.200838 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0030.png
+  artifactKey: Guid(499cc9af478eb5e489e8353968605cdd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0030.png using Guid(499cc9af478eb5e489e8353968605cdd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6f2659eed9a8ed07ce696d4a5eba3cfb') in 0.0074553 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0041.png
+  artifactKey: Guid(cd93cd07b4a412947b8df7af9d7f164d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0041.png using Guid(cd93cd07b4a412947b8df7af9d7f164d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5b629472bbc38406e239e07d7ca1507a') in 0.0081516 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.011576 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0015.png
+  artifactKey: Guid(d43feab855267a446a56694f97c0154a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0015.png using Guid(d43feab855267a446a56694f97c0154a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a4a8e79c1fe9a17a25e06c19d9b79a6e') in 0.0064166 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0027.png
+  artifactKey: Guid(d5c8475d4c244c043bd59eadeae6666b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0027.png using Guid(d5c8475d4c244c043bd59eadeae6666b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dc8ca02ee7afb02b6059d7d8c255a276') in 0.0071312 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.566989 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0000.png
+  artifactKey: Guid(55d65d0cda6cd984bb116fd9e0043c5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0000.png using Guid(55d65d0cda6cd984bb116fd9e0043c5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '34c84ca28b0ea5b71627c2089dad5855') in 0.010013 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0008.png
+  artifactKey: Guid(0ce074b9d1d90c34f9d395b8d82f1998) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0008.png using Guid(0ce074b9d1d90c34f9d395b8d82f1998) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '02ec552b0c83b10a7152bc7c974b6a36') in 0.0082402 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

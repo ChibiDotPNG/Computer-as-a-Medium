@@ -3,7 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8CEDCF1A-9395-CE66-B043-183CDC26F930}|Assembly-CSharp.csproj|c:\\users\\brean\\downloads\\documents\\github\\computer as a medium\\2d-pro\\assets\\scripts\\evilhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8CEDCF1A-9395-CE66-B043-183CDC26F930}|Assembly-CSharp.csproj|c:\\users\\brean\\downloads\\documents\\github\\computer as a medium\\2d-pro\\assets\\scripts\\ouch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CEDCF1A-9395-CE66-B043-183CDC26F930}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ouch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEDCF1A-9395-CE66-B043-183CDC26F930}|Assembly-CSharp.csproj|C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\assets\\scripts\\evilhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8CEDCF1A-9395-CE66-B043-183CDC26F930}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\evilhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -29,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{8CEDCF1A-9395-CE66-B043-183CDC26F930}|Assembly-CSharp.csproj|C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\assets\\scripts\\playerattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8CEDCF1A-9395-CE66-B043-183CDC26F930}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8CEDCF1A-9395-CE66-B043-183CDC26F930}|Assembly-CSharp.csproj|C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\assets\\scripts\\ouch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CEDCF1A-9395-CE66-B043-183CDC26F930}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ouch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,17 +42,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 0,
               "Title": "ouch.cs",
               "DocumentMoniker": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Assets\\Scripts\\ouch.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ouch.cs",
               "ToolTip": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Assets\\Scripts\\ouch.cs",
               "RelativeToolTip": "Assets\\Scripts\\ouch.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-04T21:08:30.766Z",
               "IsPinned": true,
@@ -60,7 +60,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "EVILHEALTH.cs",
               "DocumentMoniker": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Assets\\Scripts\\EVILHEALTH.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\EVILHEALTH.cs",
@@ -68,12 +68,11 @@
               "RelativeToolTip": "Assets\\Scripts\\EVILHEALTH.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T15:49:14.774Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T15:49:14.774Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "PlayerAttack.cs",
               "DocumentMoniker": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Assets\\Scripts\\PlayerAttack.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerAttack.cs",
@@ -81,12 +80,11 @@
               "RelativeToolTip": "Assets\\Scripts\\PlayerAttack.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T04:01:35.219Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T04:01:35.219Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "BULLETTIME.cs",
               "DocumentMoniker": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Assets\\Scripts\\BULLETTIME.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\BULLETTIME.cs",
@@ -94,12 +92,11 @@
               "RelativeToolTip": "Assets\\Scripts\\BULLETTIME.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T01:02:36.276Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T01:02:36.276Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "heal.cs",
               "DocumentMoniker": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Assets\\Scripts\\heal.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\heal.cs",
@@ -107,12 +104,11 @@
               "RelativeToolTip": "Assets\\Scripts\\heal.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T21:27:41.097Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-04T21:27:41.097Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "moveit.cs",
               "DocumentMoniker": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Assets\\Scripts\\moveit.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\moveit.cs",
@@ -120,12 +116,11 @@
               "RelativeToolTip": "Assets\\Scripts\\moveit.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T20:04:07.782Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-04T20:04:07.782Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "GameManager.cs",
               "DocumentMoniker": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Assets\\Scripts\\GameManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
@@ -133,12 +128,11 @@
               "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T21:31:36.465Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-04T21:31:36.465Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "PlayerHealth.cs",
               "DocumentMoniker": "C:\\Users\\brean\\Downloads\\Documents\\GitHub\\Computer as a Medium\\2d-pro\\Assets\\Scripts\\PlayerHealth.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerHealth.cs",
@@ -146,8 +140,7 @@
               "RelativeToolTip": "Assets\\Scripts\\PlayerHealth.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-04T20:48:09.169Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-04T20:48:09.169Z"
             }
           ]
         }
