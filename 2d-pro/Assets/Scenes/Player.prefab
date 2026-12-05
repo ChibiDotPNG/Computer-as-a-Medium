@@ -307,7 +307,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: ee27b68941d96004b93d0d9bc7f8cde4, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 3834f89c707ff98449bbb305294c5db3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -348,10 +348,10 @@ MonoBehaviour:
   moveSpeed: 100
   rb: {fileID: 8648228689257452336}
   spriteRenderer: {fileID: 6536973631821987307}
-  kLeft: {fileID: 21300000, guid: 373f0edb794223e4282e3b8db2a45ae0, type: 3}
-  kRight: {fileID: 21300000, guid: 1a1632aca0d3bbb4caa25bae34a3f859, type: 3}
-  kFront: {fileID: 21300000, guid: ee27b68941d96004b93d0d9bc7f8cde4, type: 3}
-  kBack: {fileID: 21300000, guid: 1a8d6448516a29f4cbfce15791d2ba3e, type: 3}
+  kLeft: {fileID: 21300000, guid: 1ab15af797a45d94db7229a4a65ad10e, type: 3}
+  kRight: {fileID: 21300000, guid: d4e17baa6a418a547a7a68fb07c1115d, type: 3}
+  kFront: {fileID: 21300000, guid: 3834f89c707ff98449bbb305294c5db3, type: 3}
+  kBack: {fileID: 21300000, guid: cda801d498fbe0c4381977ae2df673c3, type: 3}
 --- !u!50 &8648228689257452336
 Rigidbody2D:
   serializedVersion: 5
@@ -413,17 +413,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: -0.4375}
   m_SpriteTilingProperty:
-    border: {x: 0.1, y: 0.1, z: 0.1, w: 0.1}
+    border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.6, y: 2.7}
+    oldSize: {x: 1.6, y: 1.6}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.6, y: 2.7}
+  m_Size: {x: 1.6, y: 1.0749998}
   m_EdgeRadius: 0
 --- !u!114 &5721758900489494120
 MonoBehaviour:
