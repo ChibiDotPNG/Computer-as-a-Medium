@@ -64,11 +64,13 @@
     <Compile Include="Assets\Scripts\BULLETTIME.cs" />
     <Compile Include="Assets\Scripts\PlayerHealth.cs" />
     <Compile Include="Assets\Scripts\ouch.cs" />
+    <Compile Include="Assets\Scripts\Unlockify.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\Scripts\PlayerAttack.cs" />
     <Compile Include="Assets\Scripts\Caroutine.cs" />
     <Compile Include="Assets\Scripts\moveit.cs" />
     <Compile Include="Assets\Scripts\EVILHEALTH.cs" />
+    <Compile Include="Assets\Scripts\Mean_Down.cs" />
     <Compile Include="Assets\Scripts\heal.cs" />
     <Compile Include="Assets\Scripts\GameManager.cs" />
     <Compile Include="Assets\Scripts\respawnify.cs" />
