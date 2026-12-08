@@ -6,6 +6,10 @@ TagManager:
   tags:
   - EVILGUY
   - bullet
+  - Key1
+  - Key2
+  - Lock1
+  - Lock2
   layers:
   - Default
   - TransparentFX

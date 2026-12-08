@@ -29,12 +29,12 @@ public class PlayerAttack : MonoBehaviour
         }
         if (Keyboard.current.wKey.wasPressedThisFrame)
         {
-            t.localPosition = new Vector3(0, 2, 0);
+            t.localPosition = new Vector3(0, 1, 0);
             t.rotation = Quaternion.Euler(0, 0, 0);
         }
         if (Keyboard.current.sKey.wasPressedThisFrame)
         {
-            t.localPosition = new Vector3(0, -2, 0);
+            t.localPosition = new Vector3(0, -1, 0);
             t.rotation = Quaternion.Euler(0, 0, -180);
         }
         if (Keyboard.current.dKey.wasPressedThisFrame)

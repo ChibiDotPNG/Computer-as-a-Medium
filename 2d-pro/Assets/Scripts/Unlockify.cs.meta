@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 691fbbf993b088948859fde63e80e53c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Key1: {fileID: 7301883986045741951, guid: 84b91fd0868e2e94e9d375f52a431283, type: 3}
+  - Key2: {fileID: 7082279716141264925, guid: e87f5ea6ffc14d04abc96a33badbcfe0, type: 3}
+  - dopen: {fileID: 5989916840888315467, guid: 21477d258cc7c74418b01d4a57ea4125, type: 3}
+  - Lock1: {fileID: 2296177793825547762, guid: 171f0d58bbadbe74f89319f6cf457869, type: 3}
+  - Lock2: {fileID: 7234711127703265782, guid: c7c4bdad9f344bb42a84ec3381d08e67, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
