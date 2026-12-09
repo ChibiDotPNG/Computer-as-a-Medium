@@ -47,7 +47,7 @@ public class EVILHEALTH : MonoBehaviour
     {
         showDeathText = true;
         yield return new WaitForSeconds(DestroyDelay);
-        Destroy(gameObject);
+        EVILGUY.SetActive(false);
     }
 
     void OnGUI()

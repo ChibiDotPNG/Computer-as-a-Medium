@@ -68,12 +68,12 @@
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\Scripts\PlayerAttack.cs" />
     <Compile Include="Assets\Scripts\Caroutine.cs" />
+    <Compile Include="Assets\Scripts\LoadLVL1.cs" />
     <Compile Include="Assets\Scripts\moveit.cs" />
     <Compile Include="Assets\Scripts\EVILHEALTH.cs" />
     <Compile Include="Assets\Scripts\Mean_Down.cs" />
     <Compile Include="Assets\Scripts\heal.cs" />
     <Compile Include="Assets\Scripts\GameManager.cs" />
-    <Compile Include="Assets\Scripts\respawnify.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />

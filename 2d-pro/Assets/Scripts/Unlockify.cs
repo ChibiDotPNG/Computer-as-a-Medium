@@ -32,32 +32,30 @@ public class Unlockify : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        //collecting
+        if (other.CompareTag("Key1"))
         {
-            //collecting
-            if (other.CompareTag("Key1"))
-            {
-                Key1.SetActive(false);
-                Key1Collect = true;
-            }
-            if (other.CompareTag("Key2"))
-            {
-                Key2.SetActive(false);
-                Key2Collect = true;
+            Key1.SetActive(false);
+            Key1Collect = true;
+        }
+        if (other.CompareTag("Key2"))
+        {
+            Key2.SetActive(false);
+            Key2Collect = true;
 
-            }
-            //unlocking
-            if (Keyboard.current.fKey.wasPressedThisFrame)
+        }
+        //unlocking
+        if (Keyboard.current.fKey.wasPressedThisFrame)
+        {
+            if (other.CompareTag("Lock1"))
             {
-                if (other.CompareTag("Lock1"))
+                if (Key1Collect == true)
                 {
-                    if (Key1Collect == true)
-                    {
-                        Lock1.SetActive(false);
-                        unlocked1 = true;
-                        Key1Collect = false;
-                    }
+                    Lock1.SetActive(false);
+                    unlocked1 = true;
+                    Key1Collect = false;
                 }
+
 
                 else if (Key2Collect == true)
                 {
@@ -65,28 +63,25 @@ public class Unlockify : MonoBehaviour
                     unlocked1 = true;
                     Key2Collect = false;
                 }
-                
             }
-            if (Keyboard.current.fKey.wasPressedThisFrame)
-            { 
-                if (other.CompareTag("Lock2"))
+        
+            if (other.CompareTag("Lock2"))
+            {
+                if (Key1Collect == true) 
                 {
-                    if (Key1Collect == true) 
-                    {
-                        Lock1.SetActive(false);
-                        unlocked1 = true;
-                        Key1Collect = false;
-                    }
-
-                    else if (Key2Collect == true) 
-                    {
-                        Lock1.SetActive(false);
-                        unlocked1 = true;
-                        Key2Collect = false;
-                    }
+                    Lock1.SetActive(false);
+                    unlocked1 = true;
+                    Key1Collect = false;
                 }
 
+                else if (Key2Collect == true) 
+                {
+                    Lock1.SetActive(false);
+                    unlocked1 = true;
+                    Key2Collect = false;
+                }
             }
+
 
         }
     }

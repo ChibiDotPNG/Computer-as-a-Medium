@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.0/staging' branch; Version is '6000.0.83f1 (dacc44548933) revision 14339140'; Using compiler version '193933523'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 32478 MB
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-brean" at "2026-12-08T21:03:15.9141859Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-brean" at "2026-12-09T00:08:34.8540536Z"
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-08T21:03:15Z
+Date: 2026-12-09T00:08:34Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.0.83f1\Editor\Unity.exe
@@ -19,9 +19,9 @@ C:/Users/brean/Downloads/Documents/GitHub/Computer as a Medium/2d-pro
 -logFile
 Logs/AssetImportWorker7.log
 -srvPort
-63129
+64604
 -parentPid
-15312
+28512
 -analyticsCloudUserId
 2475863912063
 -analyticsCloudProjectId
@@ -82,12 +82,12 @@ C:/Users/brean/Downloads/Documents/GitHub/Computer as a Medium/2d-pro
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [12524]  Target information:
+Player connection [37496]  Target information:
 
-Player connection [12524]  * "[IP] 192.168.1.50 [Port] 0 [Flags] 2 [Guid] 1908326872 [EditorId] 1908326872 [Version] 1048832 [Id] WindowsEditor(7,PChibi) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [37496]  * "[IP] 192.168.1.50 [Port] 0 [Flags] 2 [Guid] 3568960981 [EditorId] 3568960981 [Version] 1048832 [Id] WindowsEditor(7,PChibi) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [12524] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [12524] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [37496] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [37496] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 13
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -96,12 +96,12 @@ Input System module state changed to: Initialized.
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              6ed3d14cd2df483cb1a14b2907dc63e2
+  Session Id:              799523dc06e54dea91921f39b83776a8
   Correlation Id:          31fe576b3789b3291c3502b2d772698b
-  External correlation Id: 1708258686251846129
+  External correlation Id: 708937408258698252
   Machine Id:              3butRb8wNCZGF9hbadwbPmuSDMU=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-brean" (connect: 0.00s, validation: 0.00s, handshake: 0.03s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-brean-notifications" at "2026-12-08T21:03:15.944574Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-brean-notifications" at "2026-12-09T00:08:34.8889595Z"
 [Licensing::Module] Licensing Background thread has ended after 0.03s
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
@@ -110,7 +110,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 2.59 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 2.35 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.0.83f1 (dacc44548933)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/Resources/UnitySubsystems
@@ -126,13 +126,13 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56740
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56144
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.003771 seconds.
-- Loaded All Assemblies, in  0.246 seconds
+Registered in 0.002953 seconds.
+- Loaded All Assemblies, in  0.272 seconds
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -140,35 +140,35 @@ Package Manager log level set to [2]
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.200 seconds
-Domain Reload Profiling: 444ms
-	BeginReloadAssembly (83ms)
+- Finished resetting the current domain, in  0.243 seconds
+Domain Reload Profiling: 513ms
+	BeginReloadAssembly (88ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (0ms)
-	RebuildCommonClasses (23ms)
+	RebuildCommonClasses (26ms)
 	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (34ms)
-	LoadAllAssembliesAndSetupDomain (97ms)
-		LoadAssemblies (80ms)
+	initialDomainReloadingComplete (35ms)
+	LoadAllAssembliesAndSetupDomain (113ms)
+		LoadAssemblies (86ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (95ms)
-			TypeCache.Refresh (94ms)
-				TypeCache.ScanAssembly (86ms)
+		AnalyzeDomain (111ms)
+			TypeCache.Refresh (109ms)
+				TypeCache.ScanAssembly (101ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (200ms)
+	FinalizeReload (244ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (170ms)
+		SetupLoadedEditorAssemblies (209ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (18ms)
-			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (32ms)
-			ProcessInitializeOnLoadAttributes (88ms)
-			ProcessInitializeOnLoadMethodAttributes (29ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (39ms)
+			ProcessInitializeOnLoadAttributes (114ms)
+			ProcessInitializeOnLoadMethodAttributes (32ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -183,251 +183,59 @@ Domain Reload Profiling: 444ms
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.568 seconds
-Refreshing native plugins compatible for Editor in 1.47 ms, found 5 plugins.
+- Loaded All Assemblies, in  0.603 seconds
+Refreshing native plugins compatible for Editor in 1.46 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 1.47 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 2.28 ms, found 5 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.482 seconds
-Domain Reload Profiling: 1046ms
-	BeginReloadAssembly (112ms)
+- Finished resetting the current domain, in  0.557 seconds
+Domain Reload Profiling: 1154ms
+	BeginReloadAssembly (116ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (4ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (17ms)
+		CreateAndSetChildDomain (19ms)
 	RebuildCommonClasses (22ms)
 	RebuildNativeTypeToScriptingClass (7ms)
 	initialDomainReloadingComplete (27ms)
-	LoadAllAssembliesAndSetupDomain (395ms)
-		LoadAssemblies (258ms)
+	LoadAllAssembliesAndSetupDomain (424ms)
+		LoadAssemblies (279ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (200ms)
-			TypeCache.Refresh (130ms)
-				TypeCache.ScanAssembly (118ms)
-			BuildScriptInfoCaches (61ms)
-			ResolveRequiredComponents (7ms)
-	FinalizeReload (482ms)
+		AnalyzeDomain (212ms)
+			TypeCache.Refresh (138ms)
+				TypeCache.ScanAssembly (125ms)
+			BuildScriptInfoCaches (62ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (557ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (348ms)
+		SetupLoadedEditorAssemblies (424ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (79ms)
-			ProcessInitializeOnLoadAttributes (226ms)
-			ProcessInitializeOnLoadMethodAttributes (34ms)
-			AfterProcessingInitializeOnLoad (4ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (101ms)
+			ProcessInitializeOnLoadAttributes (272ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (5ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (4ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 1.65 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 2.36 ms, found 5 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7127 unused Assets / (4.4 MB). Loaded Objects now: 7847.
-Memory consumption went from 158.8 MB to 154.3 MB.
-Total: 5.459700 ms (FindLiveObjects: 0.504700 ms CreateObjectMapping: 0.420500 ms MarkObjects: 3.147200 ms  DeleteObjects: 1.386200 ms)
-
 Curl error 3: URL rejected: Malformed input to a URL function
-========================================================================
-Received Import Request.
-  Time since last request: 878935.901005 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0004.png
-  artifactKey: Guid(e492f82db6127a34d89d386dcf3ca0a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0004.png using Guid(e492f82db6127a34d89d386dcf3ca0a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd54998c8d96e4173fdcedac34a9ebdf2') in 0.0875565 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0074.png
-  artifactKey: Guid(f13a4e4fde6c93a4995ffd4384f68feb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0074.png using Guid(f13a4e4fde6c93a4995ffd4384f68feb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7fbb3bfe009f3669f2df763692bc5611') in 0.0116159 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0068.png
-  artifactKey: Guid(81d90aa19eab83e4088d0823721edb44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0068.png using Guid(81d90aa19eab83e4088d0823721edb44) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a7186ebc3e292d0e6f650be309d383f2') in 0.0110959 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0043.png
-  artifactKey: Guid(31e20ccbbc1b2a54bac1fb6b13683da0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0043.png using Guid(31e20ccbbc1b2a54bac1fb6b13683da0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a441e91baf778263ec8a0300ec4e60bc') in 0.0124398 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0036.png
-  artifactKey: Guid(55de7b3d742517e4da1ecda0c5a67c89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0036.png using Guid(55de7b3d742517e4da1ecda0c5a67c89) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ace91e61a13fb89c90b491ec00415f47') in 0.0103891 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0014.png
-  artifactKey: Guid(4eb626bc09e1b524d909688317d64f68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0014.png using Guid(4eb626bc09e1b524d909688317d64f68) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '827e2eb8316c2f4557d67299505f8462') in 0.0150807 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0023.png
-  artifactKey: Guid(8aef520a56eec074c9cf60646be7b78e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0023.png using Guid(8aef520a56eec074c9cf60646be7b78e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'efc96bee6e39f4a39725ca91ec4f5001') in 0.0108085 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0048.png
-  artifactKey: Guid(bc3ad7888c13939408f1bfc30265a7e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0048.png using Guid(bc3ad7888c13939408f1bfc30265a7e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ad0e240dabe0c4abe096104bea9b9207') in 0.0108279 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0012.png
-  artifactKey: Guid(5dfc7d5c7a980e048ac68d8e783afe76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0012.png using Guid(5dfc7d5c7a980e048ac68d8e783afe76) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '17d64a301d00a220bb00eb7384f7ed8a') in 0.0115211 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0038.png
-  artifactKey: Guid(302ac4146e5d33644a773992d9f303f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0038.png using Guid(302ac4146e5d33644a773992d9f303f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ea3a59fe587a94a1f329446d912af237') in 0.0120562 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0020.png
-  artifactKey: Guid(d491626e849a134439afa5a38fbbb2ef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0020.png using Guid(d491626e849a134439afa5a38fbbb2ef) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '96eba5c58ce2ce377fd33ca3a5478ddd') in 0.0109206 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000011 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0065.png
-  artifactKey: Guid(2dc6ef1d78b0f7145906f5a71d8c358c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0065.png using Guid(2dc6ef1d78b0f7145906f5a71d8c358c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '751776fc8169562815ec065816095f3b') in 0.0119862 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0030.png
-  artifactKey: Guid(499cc9af478eb5e489e8353968605cdd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0030.png using Guid(499cc9af478eb5e489e8353968605cdd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6442b285f6a4a5312f1bc673f9a52c1d') in 0.0122855 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0049.png
-  artifactKey: Guid(7d5d0717d8cc46144b16239887313ec2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0049.png using Guid(7d5d0717d8cc46144b16239887313ec2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e35c1928fa0d0d60239088d1937b8c04') in 0.0109618 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.672426 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0080.png
-  artifactKey: Guid(c53091b7de2882a48a750bfc9b03ed89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0080.png using Guid(c53091b7de2882a48a750bfc9b03ed89) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9fd3d1dc4231671af060b87c4504730c') in 0.0135506 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0082.png
-  artifactKey: Guid(f8162797a1e29d54f9637b366361e3f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0082.png using Guid(f8162797a1e29d54f9637b366361e3f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3e31a878d525c520d690278269998611') in 0.0134152 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0081.png
-  artifactKey: Guid(3efc5a30f6bd00845834520c16b2608e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0081.png using Guid(3efc5a30f6bd00845834520c16b2608e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9c1f25264f69dcf3224de6ac282b0951') in 0.0058498 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0099.png
-  artifactKey: Guid(6c9e1521af27bd6429d4cd718dd15b0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0099.png using Guid(6c9e1521af27bd6429d4cd718dd15b0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '200ac745f482d73ebddfec607bb205cd') in 0.0114714 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0102.png
-  artifactKey: Guid(0630cd26425a6fc4fabd3ea1e56ed280) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0102.png using Guid(0630cd26425a6fc4fabd3ea1e56ed280) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fdb148bdaf1d51457521319c31e6fdb6') in 0.0121522 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0098.png
-  artifactKey: Guid(3c3838d9a6c69b84299b28198b19a32e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0098.png using Guid(3c3838d9a6c69b84299b28198b19a32e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'efe9536b2795710831eba40af753e23a') in 0.0095965 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.515750 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0112.png
-  artifactKey: Guid(f337bf60b3ca6af40b55f9535990c80b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0112.png using Guid(f337bf60b3ca6af40b55f9535990c80b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7318737bc67be912a5bd3922748ba8e2') in 0.0136458 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0118.png
-  artifactKey: Guid(36a027aefbd65364c938032471144f9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0118.png using Guid(36a027aefbd65364c938032471144f9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '86240e7ba5fc6aa2913d19bebb0151c0') in 0.0110715 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0122.png
-  artifactKey: Guid(87c246f567d7a0645a742a0ae172b447) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0122.png using Guid(87c246f567d7a0645a742a0ae172b447) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '94479e4bd5a3cbbc21bad182b7ccef7e') in 0.0110814 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000010 seconds.
-  path: Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0126.png
-  artifactKey: Guid(c17b5021e5bb71840af58c236f71b21d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Art/Sprites/kenney_tiny-dungeon/Tiles/tile_0126.png using Guid(c17b5021e5bb71840af58c236f71b21d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4750db614a303226f6d61734a345d52a') in 0.0145341 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+Unloading 7127 unused Assets / (4.2 MB). Loaded Objects now: 7847.
+Memory consumption went from 160.7 MB to 156.5 MB.
+Total: 7.164500 ms (FindLiveObjects: 0.612600 ms CreateObjectMapping: 0.561900 ms MarkObjects: 3.982400 ms  DeleteObjects: 2.006400 ms)
 
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AssetImportWorker is now disconnected from the server

@@ -454,6 +454,7 @@
 "Assets/Scripts/Caroutine.cs"
 "Assets/Scripts/EVILHEALTH.cs"
 "Assets/Scripts/GameManager.cs"
+"Assets/Scripts/LoadLVL1.cs"
 "Assets/Scripts/Mean_Down.cs"
 "Assets/Scripts/PlayerAttack.cs"
 "Assets/Scripts/PlayerHealth.cs"
@@ -461,7 +462,6 @@
 "Assets/Scripts/heal.cs"
 "Assets/Scripts/moveit.cs"
 "Assets/Scripts/ouch.cs"
-"Assets/Scripts/respawnify.cs"
 "Assets/TutorialInfo/Scripts/Readme.cs"
 -langversion:9.0
 /deterministic
