@@ -1,0 +1,54 @@
+{ "pid": 8380, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 8380, "tid": 1, "ts": 1796847905176743, "dur": 7922, "ph": "X", "name": "<Add>b__0", "args": {} },
+{ "pid": 8380, "tid": 1, "ts": 1796847905184674, "dur": 86304, "ph": "X", "name": "<Add>b__0", "args": {} },
+{ "pid": 8380, "tid": 1, "ts": 1796847905270987, "dur": 2392, "ph": "X", "name": "WriteJson", "args": {} },
+{ "pid": 8380, "tid": 1476, "ts": 1796847905304337, "dur": 1983, "ph": "X", "name": "", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ph": "M", "name": "thread_name", "args": { "name": "ReadEntireBinlogFromIpcAsync" } },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905174058, "dur": 16185, "ph": "X", "name": "WaitForConnectionAsync", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905190247, "dur": 101302, "ph": "X", "name": "UpdateFromStreamAsync", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905191906, "dur": 3004, "ph": "X", "name": "ReadAsync 0", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905194922, "dur": 1647, "ph": "X", "name": "ProcessMessages 551", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905196574, "dur": 69, "ph": "X", "name": "ReadAsync 551", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905196647, "dur": 1, "ph": "X", "name": "ProcessMessages 32", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905196650, "dur": 82175, "ph": "X", "name": "ReadAsync 32", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905278835, "dur": 2, "ph": "X", "name": "ProcessMessages 12", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905278840, "dur": 69, "ph": "X", "name": "ReadAsync 12", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905278915, "dur": 371, "ph": "X", "name": "ProcessMessages 13", "args": {} },
+{ "pid": 8380, "tid": 12884901888, "ts": 1796847905279290, "dur": 11131, "ph": "X", "name": "ReadAsync 13", "args": {} },
+{ "pid": 8380, "tid": 1476, "ts": 1796847905306327, "dur": 44, "ph": "X", "name": "ReadEntireBinlogFromIpcAsync", "args": {} },
+{ "pid": 8380, "tid": 8589934592, "ph": "M", "name": "thread_name", "args": { "name": "WaitForBuildProgramInputDataBeingWrittenAndSendDagReadyMessageAsync" } },
+{ "pid": 8380, "tid": 8589934592, "ts": 1796847905170418, "dur": 103003, "ph": "X", "name": "await writeBuildProgramInputDataTask", "args": {} },
+{ "pid": 8380, "tid": 8589934592, "ts": 1796847905273424, "dur": 5, "ph": "X", "name": "WritePipe.WaitConnectionAsync", "args": {} },
+{ "pid": 8380, "tid": 8589934592, "ts": 1796847905273430, "dur": 991, "ph": "X", "name": "WriteDagReadyMessage", "args": {} },
+{ "pid": 8380, "tid": 1476, "ts": 1796847905306374, "dur": 9, "ph": "X", "name": "WaitForBuildProgramInputDataBeingWrittenAndSendDagReadyMessageAsync", "args": {} },
+{ "pid": 8380, "tid": 4294967296, "ph": "M", "name": "thread_name", "args": { "name": "BuildAsync" } },
+{ "pid": 8380, "tid": 4294967296, "ts": 1796847905150318, "dur": 142410, "ph": "X", "name": "RunBackend", "args": {} },
+{ "pid": 8380, "tid": 4294967296, "ts": 1796847905154079, "dur": 8553, "ph": "X", "name": "BackendProgram.Start", "args": {} },
+{ "pid": 8380, "tid": 4294967296, "ts": 1796847905292790, "dur": 3344, "ph": "X", "name": "await WaitForAndApplyScriptUpdaters", "args": {} },
+{ "pid": 8380, "tid": 4294967296, "ts": 1796847905296372, "dur": 99, "ph": "X", "name": "await taskToReadBuildProgramOutput", "args": {} },
+{ "pid": 8380, "tid": 1476, "ts": 1796847905306385, "dur": 11, "ph": "X", "name": "BuildAsync", "args": {} },
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1796847905187556, "dur":59, "ph":"X", "name": "IPC_Client_InitializeAndConnectToParent",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796847905187653, "dur":4275, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796847905191944, "dur":103, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796847905192071, "dur":369, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796847905192473, "dur":71, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796847905192544, "dur":87133, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796847905279678, "dur":218, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796847905280071, "dur":4424, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1796847905193113, "dur":2942, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"BuildPlayerDataGenerator Library/BuildPlayerData/Editor/TypeDb-All.json" }}
+,{ "pid":12345, "tid":1, "ts":1796847905196056, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1796847905196136, "dur":83522, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1796847905193275, "dur":86407, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1796847905193330, "dur":86351, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796847905193170, "dur":82558, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1796847905279396, "dur":233, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.83f1/Editor/Data/Tools/BuildPipeline" }}
+,{ "pid":12345, "tid":4, "ts":1796847905275729, "dur":3906, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1796847905193182, "dur":86495, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1796847905193400, "dur":86260, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1796847905193465, "dur":86190, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1796847905193223, "dur":86434, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1796847905290809, "dur":325, "ph":"X", "name": "ProfilerWriteOutput" }
+,{ "pid": 8380, "tid": 1476, "ts": 1796847905307036, "dur": 2977, "ph": "X", "name": "Wait for external events", "args": {"First to finish": "backend1.traceevents"} },
+{ "pid": 8380, "tid": 1476, "ts": 1796847905310104, "dur": 2516, "ph": "X", "name": "backend1.traceevents", "args": {} },
+{ "pid": 8380, "tid": 1476, "ts": 1796847905303648, "dur": 10307, "ph": "X", "name": "Write chrome-trace events", "args": {} },

@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 42d7d790be7cbff439ffbaa2e212e845
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - rb: {instanceID: 0}
+  - spriteRenderer: {instanceID: 0}
+  - kLeft: {fileID: 21300000, guid: 1ab15af797a45d94db7229a4a65ad10e, type: 3}
+  - kRight: {fileID: 21300000, guid: d4e17baa6a418a547a7a68fb07c1115d, type: 3}
+  - kBack: {fileID: 21300000, guid: cda801d498fbe0c4381977ae2df673c3, type: 3}
+  - kFront: {fileID: 21300000, guid: 3834f89c707ff98449bbb305294c5db3, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
